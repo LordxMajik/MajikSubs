@@ -1,0 +1,300 @@
+﻿<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MajikSubs — by LordxMajik</title>
+  <link rel="icon" type="image/x-icon" href="Logo.ico" />
+  <style>
+    :root {
+      --bg: #0c0e14;
+      --card: #151924;
+      --border: #252c3d;
+      --text: #f3f5f9;
+      --muted: #9aa3b8;
+      --accent: #7c5cff;
+      --accent-hover: #6947f5;
+      --green: #22c55e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #181d2c 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 18px 64px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 24px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .app-logo {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+      border-radius: 18px;
+      background: #0e121b;
+      border: 1px solid var(--border);
+      padding: 8px;
+      margin: 0 auto 14px;
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(124, 92, 255, 0.16);
+      color: #b7a6ff;
+      border: 1px solid rgba(124, 92, 255, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 6px;
+    }
+
+    .creator {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 18px;
+    }
+
+    .desc {
+      max-width: 620px;
+      margin: 0 auto 24px;
+      color: #d6dce8;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: #1d2332;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: #3a4561;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+
+    ol {
+      padding-left: 20px;
+      color: #d6dce8;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      background: #0d1017;
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: Consolas, monospace;
+      color: #7ee787;
+    }
+
+    .note {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid var(--green);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .socials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      background: #1b202e;
+      border: 1px solid var(--border);
+      padding: 13px 14px;
+      border-radius: 10px;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: 0.2s ease;
+    }
+
+    .social-link:hover {
+      border-color: var(--accent);
+      background: #202738;
+    }
+
+    .social-link svg.mono-icon {
+      width: 20px;
+      height: 20px;
+      min-width: 20px;
+      min-height: 20px;
+      display: block;
+      fill: #ffffff;
+    }
+
+    .social-link svg.yt-logo {
+      width: 26px;
+      height: 18px;
+      min-width: 26px;
+      min-height: 18px;
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    footer img {
+      width: 18px;
+      height: 18px;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <img src="Logo.ico" alt="MajikSubs Logo" class="app-logo" />
+      <div class="badge">Windows Standalone Utility (.exe)</div>
+      <h1>MajikSubs</h1>
+      <div class="creator">by LordxMajik</div>
+      <p class="desc">
+        Ζωντανοί υπότιτλοι από ελληνικά σε αγγλικά για streams με άμεση σύνδεση στο OBS Studio.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#BUY_LINK_HERE">Αγορά / Λήψη (.exe)</a>
+        <a class="btn btn-secondary" href="#obs-setup">Οδηγίες OBS</a>
+      </div>
+    </section>
+
+    <section class="card" id="obs-setup">
+      <h2>Γρήγορη σύνδεση με το OBS</h2>
+      <ol>
+        <li>Άνοιξε το <code>.exe</code> (αν εμφανιστεί Windows SmartScreen, πάτα <em>More info</em> → <em>Run anyway</em>).</li>
+        <li>Διάλεξε μικρόφωνο και πάτα <strong>Start Mic</strong>.</li>
+        <li>Αντίγραψε το URL <code>http://127.0.0.1:9876/subtitles</code>.</li>
+        <li>Στο OBS βάλε <strong>Sources → + → Browser</strong>, επικόλλησε το URL και ρύθμισε π.χ. Width <code>1220</code> και Height <code>220</code>.</li>
+        <li>Για διαφάνεια πάνω από το stream, πρόσθεσε <strong>Filters → Chroma Key</strong> στο πράσινο φόντο.</li>
+      </ol>
+      <div class="note">
+        Οι ρυθμίσεις και το αρχείο υποτίτλων αποθηκεύονται αυτόματα στον φάκελο AppData του χρήστη.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Κοινότητα &amp; Socials</h2>
+      <div class="socials">
+        <a class="social-link" href="https://discord.com/invite/BV4YaxU7v3" target="_blank" rel="noopener">
+          <svg class="mono-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path d="M19.7 4.4A19 19 0 0 0 15 3l-.2.4a17.5 17.5 0 0 0-5.6 0L9 3a19 19 0 0 0-4.7 1.4C1.8 8.1 1.1 11.7 1.4 15.2a19.2 19.2 0 0 0 5.8 2.9l.6-1a12.3 12.3 0 0 1-1.9-.9l.5-.4a13.6 13.6 0 0 0 11.2 0l.5.4c-.6.4-1.2.7-1.9.9l.6 1a19.2 19.2 0 0 0 5.8-2.9c.4-4-.7-7.6-2.9-10.8zM8.5 13c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2zm7 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2z"/>
+          </svg>
+          <span>Discord</span>
+        </a>
+
+        <a class="social-link" href="https://www.youtube.com/@LordxMajik" target="_blank" rel="noopener">
+          <svg class="yt-logo" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true">
+            <rect x="0.5" y="0.5" width="27" height="19" rx="5" fill="#FF0000"/>
+            <polygon points="11.2,5.6 18.8,10 11.2,14.4" fill="#FFFFFF"/>
+          </svg>
+          <span>YouTube</span>
+        </a>
+
+        <a class="social-link" href="https://www.tiktok.com/@lordxmajik_" target="_blank" rel="noopener">
+          <svg class="mono-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path d="M16.6 5.8A4.3 4.3 0 0 1 13 2h-3v13.2a2.6 2.6 0 1 1-2.6-2.6c.3 0 .6 0 .8.1V9.8a5.6 5.6 0 1 0 4.8 5.5V8.6a7.2 7.2 0 0 0 4.2 1.4V7a4.3 4.3 0 0 1-.6-1.2z"/>
+          </svg>
+          <span>TikTok</span>
+        </a>
+
+        <a class="social-link" href="https://www.twitch.tv/lordxmajik" target="_blank" rel="noopener">
+          <svg class="mono-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path d="M4 2 2 6.5v13h5V22l2.5-2.5H13l7-7V2H4zm14 9.5-3 3h-3.5L9 17v-2.5H6V4h12v7.5zM13 7h2v4h-2V7zm-4 0h2v4H9V7z"/>
+          </svg>
+          <span>Twitch</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <img src="Logo.ico" alt="" />
+      <span>MajikSubs — by LordxMajik</span>
+    </footer>
+  </div>
+</body>
+</html>
